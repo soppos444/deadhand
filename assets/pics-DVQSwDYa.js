@@ -1,0 +1,1 @@
+var e=Object.assign({}),t=new Map;for(let[n,r]of Object.entries(e))t.set(/([^/]+)\.\w+$/.exec(n)[1],r);var n=e=>t.get(e)??null,r=()=>[...t.keys()];export{r as n,n as t};
